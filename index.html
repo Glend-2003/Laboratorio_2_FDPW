@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sitio Web - Slider y Gallery</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <script src="./script.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+
+</head>
+<body>
+    <!-- Slider Principal -->
+    <section class="main-slider">
+        <div class="slide active" style="background-image: url('img/spiderman.jpg')">
+            <div class="slide-content">
+                <h2>Explora Nuevos Horizontes</h2>
+                <p>Descubre paisajes increíbles y vive aventuras únicas en los destinos más espectaculares del mundo.</p>
+                <button class="btn btn-primary btn-lg">Explorar Ahora</button>
+            </div>
+        </div>
+        
+        <div class="slide" style="background-image: url('img/mine.jpg')">
+            <div class="slide-content">
+                <h2>Conecta con la Naturaleza</h2>
+                <p>Sumérgete en bosques místicos y experimenta la tranquilidad que solo la naturaleza puede ofrecer.</p>
+                <button class="btn btn-success btn-lg">Descubrir Más</button>
+            </div>
+        </div>
+        
+        <div class="slide" style="background-image: url('img/fort.jpg')">
+            <div class="slide-content">
+                <h2>Aventuras con amigos</h2>
+                <p>Únete a nosotros para explorar juntos y crear recuerdos inolvidables en cada destino.</p>
+                <button class="btn btn-info btn-lg">Comenzar Aventura</button>
+            </div>
+        </div>
+        
+        <button class="slider-nav prev" onclick="changeSlide(-1)"><i class="fas fa-chevron-left"></i></button>
+        <button class="slider-nav next" onclick="changeSlide(1)"><i class="fas fa-chevron-right"></i></button>
+        
+        <div class="slider-indicators">
+            <span class="indicator active" onclick="currentSlide(1)"></span>
+            <span class="indicator" onclick="currentSlide(2)"></span>
+            <span class="indicator" onclick="currentSlide(3)"></span>
+        </div>
+    </section>
+    
+    <!-- Carrousel de Patrocinadores -->
+    <section class="sponsors-section">
+        <div class="container">
+            <h2 class="text-center mb-5">Nuestros Patrocinadores</h2>
+            <div class="sponsors-carousel">
+                <div class="sponsors-track">
+                    <div class="sponsor-item"><img src="img/IMG/IMG/adidas_PNG18.png" alt="Nike"></div>
+                    <div class="sponsor-item"><img src="img/IMG/IMG/amazon.png" alt="Adidas"></div>
+                    <div class="sponsor-item"><img src="img/IMG/IMG/puma-37624.png" alt="Puma"></div>
+                    <div class="sponsor-item"><img src="img/IMG/IMG/apple.png" alt="Apple"></div>
+                    <div class="sponsor-item"><img src="img/IMG/IMG/microsoft.png" alt="Microsoft"></div>
+                    <div class="sponsor-item"><img src="img/IMG/IMG/google.png" alt="Google"></div>
+                    <div class="sponsor-item"><img src="img/IMG/IMG/amazon.png" alt="Amazon"></div>
+                    <div class="sponsor-item"><img src="img/IMG/IMG/facebook.png" alt="Meta"></div>
+                    <div class="sponsor-item"><img src="img/IMG/IMG/coca-cola.png" alt="Coca Cola"></div>
+                    <div class="sponsor-item"><img src="img/IMG/IMG/adidas_PNG18.png" alt="Samsung"></div>
+                    <!-- Duplicados para bucle continuo -->
+                    <div class="sponsor-item"><img src="img/IMG/IMG/adidas_PNG18.png" alt="Nike"></div>
+                    <div class="sponsor-item"><img src="img/IMG/IMG/amazon.png" alt="Adidas"></div>
+                    <div class="sponsor-item"><img src="img/IMG/IMG/puma-37624.png" alt="Puma"></div>
+                    <div class="sponsor-item"><img src="img/IMG/IMG/apple.png" alt="Apple"></div>
+                    <div class="sponsor-item"><img src="img/IMG/IMG/microsoft.png" alt="Microsoft"></div>
+                    <div class="sponsor-item"><img src="img/IMG/IMG/google.png" alt="Google"></div>
+                    <div class="sponsor-item"><img src="img/IMG/IMG/amazon.png" alt="Amazon"></div>
+                    <div class="sponsor-item"><img src="img/IMG/IMG/facebook.png" alt="Meta"></div>
+                    <div class="sponsor-item"><img src="img/IMG/IMG/coca-cola.png" alt="Coca Cola"></div>
+                    <div class="sponsor-item"><img src="img/IMG/IMG/adidas_PNG18.png" alt="Samsung"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="gallery-section">
+        <div class="container">
+            <h2 class="text-center mb-2">Galería de Imágenes</h2>
+            <p class="text-center text-muted mb-5">Haz clic en cualquier imagen para verla en pantalla completa</p>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item" onclick="openModal(0)">
+                    <img src="img/gato.png" alt="Lago sereno">
+                </div>
+                <div class="gallery-item" onclick="openModal(1)">
+                    <img src="img/pajaro.png" alt="Montañas majestuosas">
+                </div>
+                <div class="gallery-item" onclick="openModal(2)">
+                    <img src="img/gato.png" alt="Bosque encantado">
+                </div>
+                <div class="gallery-item" onclick="openModal(3)">
+                    <img src="img/pajaro.png" alt="Playa paradisíaca">
+                </div>
+                <div class="gallery-item" onclick="openModal(4)">
+                    <img src="img/gato.png" alt="Desierto dorado">
+                </div>
+                <div class="gallery-item" onclick="openModal(5)">
+                    <img src="img/pajaro.png" alt="Picos nevados">
+                </div>
+                <div class="gallery-item" onclick="openModal(6)">
+                    <img src="img/gato.png" alt="Valle verde">
+                </div>
+                <div class="gallery-item" onclick="openModal(7)">
+                    <img src="img/pajaro.png" alt="Cañón profundo">
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Modal de Gallery -->
+    <div class="gallery-modal" id="galleryModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()"><i class="fas fa-times"></i></button>
+            <img id="modalImage" src="" alt="">
+            <button class="modal-nav prev" onclick="changeModalImage(-1)"><i class="fas fa-chevron-left"></i></button>
+            <button class="modal-nav next" onclick="changeModalImage(1)"><i class="fas fa-chevron-right"></i></button>
+            <div class="modal-counter">
+                <span id="currentImageIndex">1</span> / <span id="totalImages">8</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.0/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+      
+    </script>
+</body>
+</html>
